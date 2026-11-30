@@ -1,0 +1,15 @@
+# Campus Chat - Python dependencies
+# Python 3.8 or newer. tkinter and every other module not listed here ship with Python.
+#
+# Install the required package:   pip install -r requirements.txt
+
+# ---------- REQUIRED (while USE_ENCRYPTION = True in src/config.py, the default) ----------
+cryptography>=41.0
+
+# ---------- OPTIONAL (the app runs without them; remove the leading '#' to install) ----------
+# Live voice calls and recording voice messages (needs the PortAudio system library on Linux)
+# sounddevice>=0.4
+# Live video calls (webcam)
+# opencv-python>=4.5
+# Preview of JPG/WebP images inside the chat (PNG/GIF work without it)
+# pillow>=9.0
