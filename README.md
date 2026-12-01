@@ -1,7 +1,7 @@
 # Campus Chat
 
 A multi-user, real-time chat application built with **Python socket programming** and a **tkinter** GUI.
-One laptop runs the admin window (which contains the server); any number of approved clients connect to it over
+One laptop runs the admin window (which contains the server); Multiple approved clients connect to it over
 the same Wi-Fi/LAN. Developed as the semester project for **Computer Networks (Lab)**, BS Software Engineering,
 University of Engineering and Technology (UET) Lahore, KSK Campus.
 
