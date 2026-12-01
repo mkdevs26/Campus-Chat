@@ -25,7 +25,6 @@ University of Engineering and Technology (UET) Lahore, KSK Campus.
 12. [Screenshots](#12-screenshots)
 13. [Known Limitations](#13-known-limitations)
 14. [Future Enhancements](#14-future-enhancements)
-15. [Contributors](#15-contributors)
 
 ---
 
